@@ -1,6 +1,6 @@
-# Busca e otimização meta-heurística
+# Busca e Otimização Meta-Heurística
 
-AV3 de Inteligência Artificial, Ciência da Computação, Universidade de Fortaleza.
+AV3 de Inteligência Artificial, Ciência da Computação.
 
 - **Paulo de Tarso Neto (RA 2410522)** implementou as funções contínuas, HC, LRS, GRS e a têmpera simulada, e validou o LRS em 50 dimensões.
 - **João Victor Martins Cid (RA 2410447)** implementou os genéticos do caixeiro e de 50 dimensões e executou as comparações de elitismo, população e LRS.
