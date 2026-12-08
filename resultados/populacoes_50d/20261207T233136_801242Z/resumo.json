@@ -1,0 +1,68 @@
+[
+  {
+    "populacao": 30,
+    "rodadas": 30,
+    "melhor_valor": 237.4476547662259,
+    "pior_valor": 460.8133998089474,
+    "valor_medio": 321.68526097492986,
+    "valor_mediano": 317.2332147293986,
+    "desvio_padrao_amostral": 47.11081118790028,
+    "distancia_euclidiana_media_ao_otimo": 16.071119718619176,
+    "sucessos_tolerancia": 0,
+    "taxa_sucesso": 0.0,
+    "avaliacoes_medias": 9998,
+    "geracoes_medias": 356,
+    "tempo_medio_s": 0.2932092666666601,
+    "tempo_mediano_s": 0.29144690000021,
+    "medicoes_memoria": 30,
+    "memoria_pico_media_bytes": 108061.86666666667,
+    "memoria_pico_maxima_bytes": 109136,
+    "motivos_parada": {
+      "orcamento_avaliacoes": 30
+    }
+  },
+  {
+    "populacao": 50,
+    "rodadas": 30,
+    "melhor_valor": 155.83480929948138,
+    "pior_valor": 390.4707945313325,
+    "valor_medio": 271.71708495537536,
+    "valor_mediano": 271.9684716457844,
+    "desvio_padrao_amostral": 52.63244282675534,
+    "distancia_euclidiana_media_ao_otimo": 15.133524468756235,
+    "sucessos_tolerancia": 0,
+    "taxa_sucesso": 0.0,
+    "avaliacoes_medias": 9986,
+    "geracoes_medias": 207,
+    "tempo_medio_s": 0.3040926599999693,
+    "tempo_mediano_s": 0.3041947000001528,
+    "medicoes_memoria": 30,
+    "memoria_pico_media_bytes": 176709.33333333334,
+    "memoria_pico_maxima_bytes": 177984,
+    "motivos_parada": {
+      "orcamento_avaliacoes": 30
+    }
+  },
+  {
+    "populacao": 100,
+    "rodadas": 30,
+    "melhor_valor": 192.3622726289187,
+    "pior_valor": 332.7556846280401,
+    "valor_medio": 266.0414509118447,
+    "valor_mediano": 260.850615774057,
+    "desvio_padrao_amostral": 34.614440572369276,
+    "distancia_euclidiana_media_ao_otimo": 14.279982765854902,
+    "sucessos_tolerancia": 0,
+    "taxa_sucesso": 0.0,
+    "avaliacoes_medias": 9998,
+    "geracoes_medias": 101,
+    "tempo_medio_s": 0.3389908133333241,
+    "tempo_mediano_s": 0.3372158499998932,
+    "medicoes_memoria": 30,
+    "memoria_pico_media_bytes": 348226.93333333335,
+    "memoria_pico_maxima_bytes": 348560,
+    "motivos_parada": {
+      "orcamento_avaliacoes": 30
+    }
+  }
+]

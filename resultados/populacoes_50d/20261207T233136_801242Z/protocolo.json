@@ -1,0 +1,271 @@
+{
+  "versao": 1,
+  "escopo": "comparacao entre populacoes do genetico real",
+  "lrs_incluido": false,
+  "populacoes": [
+    30,
+    50,
+    100
+  ],
+  "sementes": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+  ],
+  "base": {
+    "max_geracoes": 1000,
+    "max_avaliacoes": 10000,
+    "tamanho_torneio": 3,
+    "quantidade_elites": 2,
+    "eta_sbx": 1.0,
+    "probabilidade_mutacao": 0.01,
+    "passo_mutacao": 0.01,
+    "tolerancia_objetivo": 1e-06
+  },
+  "limites": [
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ],
+    [
+      -5.12,
+      5.12
+    ]
+  ],
+  "formula": "sum(x_i**2 + 10*(1-cos(pi*x_i)))",
+  "otimo_referencia": 0.0,
+  "passo_curva": 100,
+  "regra_curva": "ultimo melhor valor de uma geracao completa ate o limite; sem antecipar valores futuros",
+  "medir_memoria": true,
+  "tempo": "execucao sem tracemalloc, com historico; exportacao excluida",
+  "memoria": "repeticao com mesma semente sem historico; pico Python tracemalloc, nao RSS",
+  "ordem": "rotacao dos tamanhos de populacao a cada semente",
+  "python": "3.15.0",
+  "plataforma": "Windows-11-10.0.26300-SP0",
+  "sha256_codigo": {
+    "busca_otimizacao/comparacao_50d.py": "f83f399071bc4fdd020f33eacde8834261ac1e8ce276971997ff23e7205b8683",
+    "busca_otimizacao/experimentos_50d.py": "ccc04fe71bb39ddd1bade902aea70db3e916d0f0834a22626da5c8e626585379",
+    "executar_genetico_real.py": "fa5cdaaa934f0b7eceb8186d96efa5c69b6dd1d8bc68a9d83bd930d8eb243338",
+    "executar_experimentos_50d.py": "8557e8ec87126bab49b12a7814b274280fea195f5864accdfdac570b9ac1a16a"
+  },
+  "protocolo_id": "e6d4a5cedfe2a283c2b64a106f5943323d5f448c58cb88cf38b677f18fc2fd3b"
+}

@@ -1,58 +1,9 @@
-# Validação do executor de elitismo
+# Validação do elitismo
 
-Data: 05/12/2026. Ambiente desta validação: Python 3.12.16, Linux. Reproduzir no Python 3.15.0 do integrante. Não usar os tempos abaixo como medições do computador do integrante.
+A [bateria do caixeiro](../resultados/elitismo/20261205T192011_747210Z) contém 20 execuções de piloto e 60 de comparação. O [protocolo](../resultados/elitismo/20261205T192011_747210Z/protocolo.json) registra as sementes, os parâmetros, o ambiente e o alvo definido no piloto. O [resumo](../resultados/elitismo/20261205T192011_747210Z/resumo.csv) consolida os resultados por número de elites.
 
-## Testes
+Em cada `resultado.json`, a rota é uma permutação dos índices de 1 a 160. O ciclo completo tem 162 posições, incluindo a origem na saída e no retorno. Seu custo é a soma das 161 distâncias euclidianas consecutivas.
 
-Comando: `python -m unittest discover -s tests`.
+A população inicial consome 100 avaliações. Cada geração avalia 100 − Ne filhos, pois as Ne elites preservam seus custos. Com 10.000 avaliações disponíveis, cabem até 99 gerações sem elites e 101 com duas elites. Esse orçamento limita a busca antes do teto nominal de 200 gerações.
 
-Resultado: **51 testes aprovados**. São os 38 testes anteriores e 13 novos testes do protocolo, estatísticas e executor. Não houve alteração dos operadores ou da evolução em `caixeiro.py` nesta etapa.
-
-## Verificação curta
-
-```powershell
-py executar_experimentos_caixeiro.py --populacao 30 --geracoes 20 --max-avaliacoes 600 --rodadas-piloto 2 --rodadas 3
-```
-
-Alvo do piloto: 10914.702646. Sucessos Ne=0: 2/3; Ne=2: 3/3. Os sucessos não repetiram gerações; o resumo sinalizou `sem_repeticao`. Este teste verifica o fluxo e não compõe a bateria padrão.
-
-A execução individual anterior também foi repetida com população 30, 50 gerações, torneio 3, Ne=2 e semente 42. Preservou custo inicial 13925.690738, custo final 9815.823507 e 1430 avaliações.
-
-## Bateria padrão
-
-```powershell
-py executar_experimentos_caixeiro.py
-```
-
-Foram concluídas 20 execuções de piloto e 60 de comparação. Todos os parâmetros e sementes seguem `DECISOES_EXPERIMENTAIS_PESSOA2.md`. O piloto definiu o alvo **6832.091434250673**, salvo antes da comparação. O pacote de atualização inclui os registros desta validação em `evidencias/Elitismo_Python312.zip`; a execução local gera resultados novos em `resultados/elitismo/`.
-
-| Medida | Ne=0 | Ne=2 |
-| --- | --- | --- |
-| Sucessos | 22/30 | 13/30 |
-| Taxa de sucesso | 73,33% | 43,33% |
-| Falhas por orçamento | 8 | 17 |
-| Falhas por teto de gerações | 0 | 0 |
-| Custo mediano na parada | 6818,672667 | 6889,824141 |
-| Custo médio na parada | 6920,849158 | 7060,345470 |
-| Desvio-padrão amostral do custo | 258,056053 | 336,121776 |
-| Avaliações médias | 8690 | 8848,133333 |
-| Tempo médio nesta máquina (s) | 0,243994 | 0,243767 |
-| Modas das gerações entre os sucessos | 65, 75, 89 e 95; frequência 2 cada | Sem repetição; nenhuma moda informativa |
-
-Nas condições testadas, Ne=0 apresentou maior taxa de sucesso, menor custo mediano e menor média de avaliações. Isso não estabelece superioridade geral do método sem elitismo. Não houve teste de significância; os resultados dependem da instância, alvo, sementes, população, operadores e limites escolhidos. As médias de tempo são próximas e não sustentam uma conclusão robusta de vantagem temporal.
-
-As rodadas pararam ao atingir o alvo ou esgotar o orçamento disponível para uma geração inteira. Assim, o custo final não mede o resultado de todos os grupos depois de consumirem exatamente o mesmo número de avaliações. O limite de 200 gerações não foi atingido nesta bateria.
-
-## Auditoria das saídas
-
-Além dos testes automatizados, foram conferidos os 80 arquivos `resultado.json`:
-
-- Cada rota contém exatamente os índices 1 a 160, sem repetição.
-- O ciclo exportado contém 162 posições: origem, 160 visitas e retorno à origem.
-- O custo foi recalculado a partir dos pontos 3D e corresponde ao valor salvo.
-- Nenhuma rodada ultrapassou 10.000 avaliações.
-- A contagem coincide com `100 + geracoes * (100 - Ne)`.
-- Nas rodadas com alvo, `geracao_alvo` coincide com a primeira geração do histórico que atingiu o limiar.
-- Os hashes dos quatro arquivos de execução correspondem ao código que produziu a bateria.
-
-Os resumos finais foram gerados. Ainda faltam reprodução no ambiente do integrante, figuras, interpretação conjunta e redação final para encerrar a etapa acadêmica.
+A moda considera apenas a primeira geração a atingir o [alvo experimental](DECISOES_EXPERIMENTAIS_JOAO.md) em cada sucesso. Com duas elites, todas as gerações de sucesso ocorreram uma vez. O campo `sem_repeticao` identifica esse caso.

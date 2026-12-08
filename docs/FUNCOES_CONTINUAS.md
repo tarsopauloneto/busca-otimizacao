@@ -1,6 +1,6 @@
 # Funções contínuas da AV3
 
-As funções seguem as páginas 2 a 5 do [enunciado](https://chatgpt.com/library?file_id=libfile_52d2d0de27ac8191975524f5dcf33e73&account_id=personal). Em [`continua.py`](../busca_otimizacao/continua.py), `PROBLEMAS` usa a numeração do enunciado. Cada problema expõe `avaliar(ponto)`, `limites`, `sentido`, `ponto_referencia` e `valor_referencia`. Os limites são inclusivos e a avaliação recebe um vetor com duas coordenadas.
+As funções seguem as páginas 2 a 5 do enunciado da AV3. Em [`continua.py`](../busca_otimizacao/continua.py), `PROBLEMAS` usa a numeração do enunciado. Cada problema expõe `avaliar(ponto)`, `limites`, `sentido`, `ponto_referencia` e `valor_referencia`. Os limites são inclusivos e a avaliação recebe um vetor com duas coordenadas.
 
 ## Fórmulas e referências
 
@@ -24,14 +24,3 @@ As referências numéricas foram calculadas independentemente das buscas da etap
 - **F6**. Pela identidade `sin(θ + π) = −sin(θ)`, basta maximizar `g(t) = t sin(4πt)` em `[-1, 3]`. Para `t ≤ 2.625`, vale `g(t) ≤ 2.625`. De `2.75` a `3`, o seno é não positivo. Entre `2.625` e `2.75`, a derivada decresce e cruza zero uma vez. Use 60 passos de bisseção nesse intervalo e calcule `1 + 2 g(t)`.
 
 A tolerância experimental inicial é absoluta, `abs(valor_objetivo − valor_referencia) ≤ 0.0001`, comum às seis funções. Os testes verificam a reprodução dos valores de referência com tolerância absoluta de `1e-10`.
-
-## Executar e verificar
-
-Execute na raiz com Python 3.15.0. Esta etapa usa apenas a biblioteca padrão.
-
-```powershell
-python -m unittest discover -s tests
-python -c "from busca_otimizacao.continua import PROBLEMAS; p = PROBLEMAS[2]; print(p.sentido, p.limites, p.avaliar((1.7, 1.7)))"
-```
-
-Na rodada curta, foram avaliados 16 vetores uniformes por função, com `Random(42)` inicializado uma vez e as funções percorridas de 1 a 6. Os melhores valores observados, na ordem do enunciado e com nove casas decimais, foram `979.403254692`, `1.404723643`, `9.147825200`, `23.358909357`, `1.539666536` e `3.692818030`. A segunda execução com a mesma semente reproduziu os resultados. A suíte integrada passou nos 55 testes.

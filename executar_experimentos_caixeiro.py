@@ -159,7 +159,7 @@ def main():
             "Custos finais são medidos no momento da parada. Não representam a qualidade de todos os métodos após gastar o orçamento inteiro.",
             "As modas usam gerações inteiras, sem agrupamento, somente das rodadas bem-sucedidas. Sem repetição, não há moda informativa.",
             "Sucesso significa atingir este limiar; não demonstra proximidade ao ótimo global. As comparações são descritivas, sem teste de significância.",
-            "Consulte docs/DECISOES_EXPERIMENTAIS_PESSOA2.md antes de escrever as conclusões.",
+            "Critério de custo e sementes do piloto em docs/DECISOES_EXPERIMENTAIS_JOAO.md.",
         ])
         (pasta / "resumo.md").write_text("\n".join(linhas) + "\n", encoding="utf-8")
         print(f"Resultados: {pasta.resolve()}")

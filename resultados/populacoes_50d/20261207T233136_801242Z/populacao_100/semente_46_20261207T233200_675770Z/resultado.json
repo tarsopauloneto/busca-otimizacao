@@ -1,0 +1,913 @@
+{
+  "configuracao": {
+    "tamanho_populacao": 100,
+    "max_geracoes": 1000,
+    "max_avaliacoes": 10000,
+    "tamanho_torneio": 3,
+    "quantidade_elites": 2,
+    "eta_sbx": 1.0,
+    "probabilidade_mutacao": 0.01,
+    "passo_mutacao": 0.01,
+    "tolerancia_objetivo": 1e-06,
+    "semente": 46,
+    "dimensao": 50,
+    "limites": [
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ],
+      [
+        -5.12,
+        5.12
+      ]
+    ],
+    "formula": "sum(x_i**2 + 10*(1-cos(pi*x_i)))",
+    "sentido": "minimizar",
+    "otimo_referencia": 0.0,
+    "recombinacao": "SBX por coordenada, em todos os pares selecionados",
+    "unidade_probabilidade_mutacao": "descendente",
+    "desvio_padrao_mutacao": 0.1024,
+    "tratamento_limites": "saturacao nas extremidades da caixa",
+    "python": "3.15.0",
+    "plataforma": "Windows-11-10.0.26300-SP0",
+    "tempo_metodo": "perf_counter; uma execução sem tracemalloc, incluindo histórico",
+    "memoria_metodo": "repetição com mesma semente, tracemalloc, sem histórico",
+    "memoria_pico_python_bytes": 348488,
+    "sha256_codigo": {
+      "busca_otimizacao/comparacao_50d.py": "f83f399071bc4fdd020f33eacde8834261ac1e8ce276971997ff23e7205b8683",
+      "executar_genetico_real.py": "fa5cdaaa934f0b7eceb8186d96efa5c69b6dd1d8bc68a9d83bd930d8eb243338"
+    },
+    "protocolo_id": "e6d4a5cedfe2a283c2b64a106f5943323d5f448c58cb88cf38b677f18fc2fd3b",
+    "lrs_incluido": false
+  },
+  "resultado": {
+    "melhor_solucao": [
+      0.12818257439632705,
+      -0.023983451877312812,
+      -3.7123795495523604,
+      1.815447519539702,
+      0.17166081325273297,
+      -0.20941443573628005,
+      1.9726332177002839,
+      1.7315419937735665,
+      0.1586424796714474,
+      1.5938975372253323,
+      3.862179293585215,
+      -1.81153498534897,
+      0.01580914290312059,
+      -3.5960387761428363,
+      -2.012051332440542,
+      2.124730439625547,
+      -1.7901076921091967,
+      -0.21646920885508786,
+      -0.16261934837197184,
+      4.014308545827251,
+      -0.057009274365700115,
+      -2.0997402018286877,
+      -0.04843007346098035,
+      -2.047094942134757,
+      -0.002299735388582639,
+      -4.0234072958017055,
+      -0.0654051467571794,
+      2.141375118557535,
+      1.9488737690158064,
+      -0.022096128702766504,
+      -2.0747201003168487,
+      -2.1068435044162626,
+      -1.61424426893635,
+      1.8178596501840392,
+      -1.9330289560554426,
+      -1.980662914754723,
+      0.09210471339905509,
+      -1.9694181669654596,
+      1.942987392788465,
+      -0.20426579529781008,
+      0.0007657911446107531,
+      3.7561721951191482,
+      -4.312742512817167,
+      -0.08530833189077199,
+      0.10944823336214093,
+      -2.0804165046683263,
+      0.09265774993597337,
+      -0.16673805090352278,
+      -1.8640764102579097,
+      -0.0397563933836396
+    ],
+    "melhor_valor": 252.228233289237,
+    "valor_inicial": 774.2883198812264,
+    "geracoes": 101,
+    "avaliacoes": 9998,
+    "motivo_parada": "orcamento_avaliacoes",
+    "geracao_alvo": null,
+    "historico": [
+      {
+        "geracao": 0,
+        "melhor_valor_geracao": 774.2883198812264,
+        "melhor_valor_acumulado": 774.2883198812264,
+        "avaliacoes": 100
+      },
+      {
+        "geracao": 1,
+        "melhor_valor_geracao": 724.6971424271673,
+        "melhor_valor_acumulado": 724.6971424271673,
+        "avaliacoes": 198
+      },
+      {
+        "geracao": 2,
+        "melhor_valor_geracao": 724.6971424271673,
+        "melhor_valor_acumulado": 724.6971424271673,
+        "avaliacoes": 296
+      },
+      {
+        "geracao": 3,
+        "melhor_valor_geracao": 724.6971424271673,
+        "melhor_valor_acumulado": 724.6971424271673,
+        "avaliacoes": 394
+      },
+      {
+        "geracao": 4,
+        "melhor_valor_geracao": 724.6971424271673,
+        "melhor_valor_acumulado": 724.6971424271673,
+        "avaliacoes": 492
+      },
+      {
+        "geracao": 5,
+        "melhor_valor_geracao": 724.6971424271673,
+        "melhor_valor_acumulado": 724.6971424271673,
+        "avaliacoes": 590
+      },
+      {
+        "geracao": 6,
+        "melhor_valor_geracao": 724.6971424271673,
+        "melhor_valor_acumulado": 724.6971424271673,
+        "avaliacoes": 688
+      },
+      {
+        "geracao": 7,
+        "melhor_valor_geracao": 724.6971424271673,
+        "melhor_valor_acumulado": 724.6971424271673,
+        "avaliacoes": 786
+      },
+      {
+        "geracao": 8,
+        "melhor_valor_geracao": 724.6971424271673,
+        "melhor_valor_acumulado": 724.6971424271673,
+        "avaliacoes": 884
+      },
+      {
+        "geracao": 9,
+        "melhor_valor_geracao": 724.6971424271673,
+        "melhor_valor_acumulado": 724.6971424271673,
+        "avaliacoes": 982
+      },
+      {
+        "geracao": 10,
+        "melhor_valor_geracao": 724.6971424271673,
+        "melhor_valor_acumulado": 724.6971424271673,
+        "avaliacoes": 1080
+      },
+      {
+        "geracao": 11,
+        "melhor_valor_geracao": 677.9727464122242,
+        "melhor_valor_acumulado": 677.9727464122242,
+        "avaliacoes": 1178
+      },
+      {
+        "geracao": 12,
+        "melhor_valor_geracao": 656.5808877534985,
+        "melhor_valor_acumulado": 656.5808877534985,
+        "avaliacoes": 1276
+      },
+      {
+        "geracao": 13,
+        "melhor_valor_geracao": 629.3379425915268,
+        "melhor_valor_acumulado": 629.3379425915268,
+        "avaliacoes": 1374
+      },
+      {
+        "geracao": 14,
+        "melhor_valor_geracao": 624.5458239898031,
+        "melhor_valor_acumulado": 624.5458239898031,
+        "avaliacoes": 1472
+      },
+      {
+        "geracao": 15,
+        "melhor_valor_geracao": 620.7382986385857,
+        "melhor_valor_acumulado": 620.7382986385857,
+        "avaliacoes": 1570
+      },
+      {
+        "geracao": 16,
+        "melhor_valor_geracao": 618.3298146156267,
+        "melhor_valor_acumulado": 618.3298146156267,
+        "avaliacoes": 1668
+      },
+      {
+        "geracao": 17,
+        "melhor_valor_geracao": 591.0554059463553,
+        "melhor_valor_acumulado": 591.0554059463553,
+        "avaliacoes": 1766
+      },
+      {
+        "geracao": 18,
+        "melhor_valor_geracao": 591.0554059463553,
+        "melhor_valor_acumulado": 591.0554059463553,
+        "avaliacoes": 1864
+      },
+      {
+        "geracao": 19,
+        "melhor_valor_geracao": 578.4338667864196,
+        "melhor_valor_acumulado": 578.4338667864196,
+        "avaliacoes": 1962
+      },
+      {
+        "geracao": 20,
+        "melhor_valor_geracao": 576.9774116095484,
+        "melhor_valor_acumulado": 576.9774116095484,
+        "avaliacoes": 2060
+      },
+      {
+        "geracao": 21,
+        "melhor_valor_geracao": 572.549100028943,
+        "melhor_valor_acumulado": 572.549100028943,
+        "avaliacoes": 2158
+      },
+      {
+        "geracao": 22,
+        "melhor_valor_geracao": 556.9179316406278,
+        "melhor_valor_acumulado": 556.9179316406278,
+        "avaliacoes": 2256
+      },
+      {
+        "geracao": 23,
+        "melhor_valor_geracao": 554.9446882376584,
+        "melhor_valor_acumulado": 554.9446882376584,
+        "avaliacoes": 2354
+      },
+      {
+        "geracao": 24,
+        "melhor_valor_geracao": 548.0061308221167,
+        "melhor_valor_acumulado": 548.0061308221167,
+        "avaliacoes": 2452
+      },
+      {
+        "geracao": 25,
+        "melhor_valor_geracao": 538.2385805665753,
+        "melhor_valor_acumulado": 538.2385805665753,
+        "avaliacoes": 2550
+      },
+      {
+        "geracao": 26,
+        "melhor_valor_geracao": 538.2385805665753,
+        "melhor_valor_acumulado": 538.2385805665753,
+        "avaliacoes": 2648
+      },
+      {
+        "geracao": 27,
+        "melhor_valor_geracao": 536.8690450870212,
+        "melhor_valor_acumulado": 536.8690450870212,
+        "avaliacoes": 2746
+      },
+      {
+        "geracao": 28,
+        "melhor_valor_geracao": 516.9987824240823,
+        "melhor_valor_acumulado": 516.9987824240823,
+        "avaliacoes": 2844
+      },
+      {
+        "geracao": 29,
+        "melhor_valor_geracao": 502.41376837260054,
+        "melhor_valor_acumulado": 502.41376837260054,
+        "avaliacoes": 2942
+      },
+      {
+        "geracao": 30,
+        "melhor_valor_geracao": 502.41376837260054,
+        "melhor_valor_acumulado": 502.41376837260054,
+        "avaliacoes": 3040
+      },
+      {
+        "geracao": 31,
+        "melhor_valor_geracao": 494.3684457626771,
+        "melhor_valor_acumulado": 494.3684457626771,
+        "avaliacoes": 3138
+      },
+      {
+        "geracao": 32,
+        "melhor_valor_geracao": 473.390365860539,
+        "melhor_valor_acumulado": 473.390365860539,
+        "avaliacoes": 3236
+      },
+      {
+        "geracao": 33,
+        "melhor_valor_geracao": 473.390365860539,
+        "melhor_valor_acumulado": 473.390365860539,
+        "avaliacoes": 3334
+      },
+      {
+        "geracao": 34,
+        "melhor_valor_geracao": 456.03339334717117,
+        "melhor_valor_acumulado": 456.03339334717117,
+        "avaliacoes": 3432
+      },
+      {
+        "geracao": 35,
+        "melhor_valor_geracao": 456.03339334717117,
+        "melhor_valor_acumulado": 456.03339334717117,
+        "avaliacoes": 3530
+      },
+      {
+        "geracao": 36,
+        "melhor_valor_geracao": 454.43157740556865,
+        "melhor_valor_acumulado": 454.43157740556865,
+        "avaliacoes": 3628
+      },
+      {
+        "geracao": 37,
+        "melhor_valor_geracao": 451.3115757713232,
+        "melhor_valor_acumulado": 451.3115757713232,
+        "avaliacoes": 3726
+      },
+      {
+        "geracao": 38,
+        "melhor_valor_geracao": 445.72395222682894,
+        "melhor_valor_acumulado": 445.72395222682894,
+        "avaliacoes": 3824
+      },
+      {
+        "geracao": 39,
+        "melhor_valor_geracao": 445.72395222682894,
+        "melhor_valor_acumulado": 445.72395222682894,
+        "avaliacoes": 3922
+      },
+      {
+        "geracao": 40,
+        "melhor_valor_geracao": 442.82168874893694,
+        "melhor_valor_acumulado": 442.82168874893694,
+        "avaliacoes": 4020
+      },
+      {
+        "geracao": 41,
+        "melhor_valor_geracao": 437.184563866862,
+        "melhor_valor_acumulado": 437.184563866862,
+        "avaliacoes": 4118
+      },
+      {
+        "geracao": 42,
+        "melhor_valor_geracao": 437.184563866862,
+        "melhor_valor_acumulado": 437.184563866862,
+        "avaliacoes": 4216
+      },
+      {
+        "geracao": 43,
+        "melhor_valor_geracao": 433.746418928407,
+        "melhor_valor_acumulado": 433.746418928407,
+        "avaliacoes": 4314
+      },
+      {
+        "geracao": 44,
+        "melhor_valor_geracao": 433.61393588490864,
+        "melhor_valor_acumulado": 433.61393588490864,
+        "avaliacoes": 4412
+      },
+      {
+        "geracao": 45,
+        "melhor_valor_geracao": 418.6989885309247,
+        "melhor_valor_acumulado": 418.6989885309247,
+        "avaliacoes": 4510
+      },
+      {
+        "geracao": 46,
+        "melhor_valor_geracao": 408.28982055393334,
+        "melhor_valor_acumulado": 408.28982055393334,
+        "avaliacoes": 4608
+      },
+      {
+        "geracao": 47,
+        "melhor_valor_geracao": 408.28982055393334,
+        "melhor_valor_acumulado": 408.28982055393334,
+        "avaliacoes": 4706
+      },
+      {
+        "geracao": 48,
+        "melhor_valor_geracao": 406.9283542916497,
+        "melhor_valor_acumulado": 406.9283542916497,
+        "avaliacoes": 4804
+      },
+      {
+        "geracao": 49,
+        "melhor_valor_geracao": 404.9064653617374,
+        "melhor_valor_acumulado": 404.9064653617374,
+        "avaliacoes": 4902
+      },
+      {
+        "geracao": 50,
+        "melhor_valor_geracao": 396.6139693537324,
+        "melhor_valor_acumulado": 396.6139693537324,
+        "avaliacoes": 5000
+      },
+      {
+        "geracao": 51,
+        "melhor_valor_geracao": 396.6139693537324,
+        "melhor_valor_acumulado": 396.6139693537324,
+        "avaliacoes": 5098
+      },
+      {
+        "geracao": 52,
+        "melhor_valor_geracao": 391.54299291655025,
+        "melhor_valor_acumulado": 391.54299291655025,
+        "avaliacoes": 5196
+      },
+      {
+        "geracao": 53,
+        "melhor_valor_geracao": 384.3741664738428,
+        "melhor_valor_acumulado": 384.3741664738428,
+        "avaliacoes": 5294
+      },
+      {
+        "geracao": 54,
+        "melhor_valor_geracao": 383.64708629578973,
+        "melhor_valor_acumulado": 383.64708629578973,
+        "avaliacoes": 5392
+      },
+      {
+        "geracao": 55,
+        "melhor_valor_geracao": 381.42329367193355,
+        "melhor_valor_acumulado": 381.42329367193355,
+        "avaliacoes": 5490
+      },
+      {
+        "geracao": 56,
+        "melhor_valor_geracao": 373.87877391460194,
+        "melhor_valor_acumulado": 373.87877391460194,
+        "avaliacoes": 5588
+      },
+      {
+        "geracao": 57,
+        "melhor_valor_geracao": 373.87877391460194,
+        "melhor_valor_acumulado": 373.87877391460194,
+        "avaliacoes": 5686
+      },
+      {
+        "geracao": 58,
+        "melhor_valor_geracao": 373.252389869114,
+        "melhor_valor_acumulado": 373.252389869114,
+        "avaliacoes": 5784
+      },
+      {
+        "geracao": 59,
+        "melhor_valor_geracao": 373.252389869114,
+        "melhor_valor_acumulado": 373.252389869114,
+        "avaliacoes": 5882
+      },
+      {
+        "geracao": 60,
+        "melhor_valor_geracao": 373.252389869114,
+        "melhor_valor_acumulado": 373.252389869114,
+        "avaliacoes": 5980
+      },
+      {
+        "geracao": 61,
+        "melhor_valor_geracao": 373.252389869114,
+        "melhor_valor_acumulado": 373.252389869114,
+        "avaliacoes": 6078
+      },
+      {
+        "geracao": 62,
+        "melhor_valor_geracao": 368.96836722334,
+        "melhor_valor_acumulado": 368.96836722334,
+        "avaliacoes": 6176
+      },
+      {
+        "geracao": 63,
+        "melhor_valor_geracao": 365.796387905723,
+        "melhor_valor_acumulado": 365.796387905723,
+        "avaliacoes": 6274
+      },
+      {
+        "geracao": 64,
+        "melhor_valor_geracao": 357.9020661950924,
+        "melhor_valor_acumulado": 357.9020661950924,
+        "avaliacoes": 6372
+      },
+      {
+        "geracao": 65,
+        "melhor_valor_geracao": 357.9020661950924,
+        "melhor_valor_acumulado": 357.9020661950924,
+        "avaliacoes": 6470
+      },
+      {
+        "geracao": 66,
+        "melhor_valor_geracao": 357.9020661950924,
+        "melhor_valor_acumulado": 357.9020661950924,
+        "avaliacoes": 6568
+      },
+      {
+        "geracao": 67,
+        "melhor_valor_geracao": 357.9020661950924,
+        "melhor_valor_acumulado": 357.9020661950924,
+        "avaliacoes": 6666
+      },
+      {
+        "geracao": 68,
+        "melhor_valor_geracao": 357.9020661950924,
+        "melhor_valor_acumulado": 357.9020661950924,
+        "avaliacoes": 6764
+      },
+      {
+        "geracao": 69,
+        "melhor_valor_geracao": 351.75856785494744,
+        "melhor_valor_acumulado": 351.75856785494744,
+        "avaliacoes": 6862
+      },
+      {
+        "geracao": 70,
+        "melhor_valor_geracao": 351.6718073095696,
+        "melhor_valor_acumulado": 351.6718073095696,
+        "avaliacoes": 6960
+      },
+      {
+        "geracao": 71,
+        "melhor_valor_geracao": 340.53067924716584,
+        "melhor_valor_acumulado": 340.53067924716584,
+        "avaliacoes": 7058
+      },
+      {
+        "geracao": 72,
+        "melhor_valor_geracao": 340.53067924716584,
+        "melhor_valor_acumulado": 340.53067924716584,
+        "avaliacoes": 7156
+      },
+      {
+        "geracao": 73,
+        "melhor_valor_geracao": 340.53067924716584,
+        "melhor_valor_acumulado": 340.53067924716584,
+        "avaliacoes": 7254
+      },
+      {
+        "geracao": 74,
+        "melhor_valor_geracao": 340.53067924716584,
+        "melhor_valor_acumulado": 340.53067924716584,
+        "avaliacoes": 7352
+      },
+      {
+        "geracao": 75,
+        "melhor_valor_geracao": 337.44099837590807,
+        "melhor_valor_acumulado": 337.44099837590807,
+        "avaliacoes": 7450
+      },
+      {
+        "geracao": 76,
+        "melhor_valor_geracao": 335.37284148663025,
+        "melhor_valor_acumulado": 335.37284148663025,
+        "avaliacoes": 7548
+      },
+      {
+        "geracao": 77,
+        "melhor_valor_geracao": 323.2010946617291,
+        "melhor_valor_acumulado": 323.2010946617291,
+        "avaliacoes": 7646
+      },
+      {
+        "geracao": 78,
+        "melhor_valor_geracao": 307.92687316025086,
+        "melhor_valor_acumulado": 307.92687316025086,
+        "avaliacoes": 7744
+      },
+      {
+        "geracao": 79,
+        "melhor_valor_geracao": 299.4986424226295,
+        "melhor_valor_acumulado": 299.4986424226295,
+        "avaliacoes": 7842
+      },
+      {
+        "geracao": 80,
+        "melhor_valor_geracao": 290.4094558165121,
+        "melhor_valor_acumulado": 290.4094558165121,
+        "avaliacoes": 7940
+      },
+      {
+        "geracao": 81,
+        "melhor_valor_geracao": 290.4094558165121,
+        "melhor_valor_acumulado": 290.4094558165121,
+        "avaliacoes": 8038
+      },
+      {
+        "geracao": 82,
+        "melhor_valor_geracao": 285.2569251132434,
+        "melhor_valor_acumulado": 285.2569251132434,
+        "avaliacoes": 8136
+      },
+      {
+        "geracao": 83,
+        "melhor_valor_geracao": 285.2569251132434,
+        "melhor_valor_acumulado": 285.2569251132434,
+        "avaliacoes": 8234
+      },
+      {
+        "geracao": 84,
+        "melhor_valor_geracao": 275.8697690416226,
+        "melhor_valor_acumulado": 275.8697690416226,
+        "avaliacoes": 8332
+      },
+      {
+        "geracao": 85,
+        "melhor_valor_geracao": 275.8697690416226,
+        "melhor_valor_acumulado": 275.8697690416226,
+        "avaliacoes": 8430
+      },
+      {
+        "geracao": 86,
+        "melhor_valor_geracao": 275.8697690416226,
+        "melhor_valor_acumulado": 275.8697690416226,
+        "avaliacoes": 8528
+      },
+      {
+        "geracao": 87,
+        "melhor_valor_geracao": 275.8697690416226,
+        "melhor_valor_acumulado": 275.8697690416226,
+        "avaliacoes": 8626
+      },
+      {
+        "geracao": 88,
+        "melhor_valor_geracao": 275.1817937302739,
+        "melhor_valor_acumulado": 275.1817937302739,
+        "avaliacoes": 8724
+      },
+      {
+        "geracao": 89,
+        "melhor_valor_geracao": 275.1817937302739,
+        "melhor_valor_acumulado": 275.1817937302739,
+        "avaliacoes": 8822
+      },
+      {
+        "geracao": 90,
+        "melhor_valor_geracao": 273.1263155446958,
+        "melhor_valor_acumulado": 273.1263155446958,
+        "avaliacoes": 8920
+      },
+      {
+        "geracao": 91,
+        "melhor_valor_geracao": 272.06490737490236,
+        "melhor_valor_acumulado": 272.06490737490236,
+        "avaliacoes": 9018
+      },
+      {
+        "geracao": 92,
+        "melhor_valor_geracao": 270.4431634856425,
+        "melhor_valor_acumulado": 270.4431634856425,
+        "avaliacoes": 9116
+      },
+      {
+        "geracao": 93,
+        "melhor_valor_geracao": 270.4431634856425,
+        "melhor_valor_acumulado": 270.4431634856425,
+        "avaliacoes": 9214
+      },
+      {
+        "geracao": 94,
+        "melhor_valor_geracao": 265.5164861035931,
+        "melhor_valor_acumulado": 265.5164861035931,
+        "avaliacoes": 9312
+      },
+      {
+        "geracao": 95,
+        "melhor_valor_geracao": 263.83428818414114,
+        "melhor_valor_acumulado": 263.83428818414114,
+        "avaliacoes": 9410
+      },
+      {
+        "geracao": 96,
+        "melhor_valor_geracao": 256.6006758082838,
+        "melhor_valor_acumulado": 256.6006758082838,
+        "avaliacoes": 9508
+      },
+      {
+        "geracao": 97,
+        "melhor_valor_geracao": 256.6006758082838,
+        "melhor_valor_acumulado": 256.6006758082838,
+        "avaliacoes": 9606
+      },
+      {
+        "geracao": 98,
+        "melhor_valor_geracao": 252.228233289237,
+        "melhor_valor_acumulado": 252.228233289237,
+        "avaliacoes": 9704
+      },
+      {
+        "geracao": 99,
+        "melhor_valor_geracao": 252.228233289237,
+        "melhor_valor_acumulado": 252.228233289237,
+        "avaliacoes": 9802
+      },
+      {
+        "geracao": 100,
+        "melhor_valor_geracao": 252.228233289237,
+        "melhor_valor_acumulado": 252.228233289237,
+        "avaliacoes": 9900
+      },
+      {
+        "geracao": 101,
+        "melhor_valor_geracao": 252.228233289237,
+        "melhor_valor_acumulado": 252.228233289237,
+        "avaliacoes": 9998
+      }
+    ]
+  },
+  "tempo_s": 0.34079449999990175,
+  "memoria_pico_python_bytes": 348488,
+  "erro_objetivo": 252.228233289237,
+  "distancia_euclidiana_ao_vetor_otimo": 13.76501168222288
+}

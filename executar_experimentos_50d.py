@@ -130,7 +130,7 @@ def main():
         salvar_json(pasta / "resumo.json", resumos)
         linhas = [
             "# Comparação entre populações do genético real", "",
-            "Escopo: apenas algoritmo genético. LRS não incluído; comparação final entre métodos pendente.", "",
+            "Esta bateria compara tamanhos de população. A comparação com o LRS usa `executar_comparacao_lrs_50d.py`.", "",
             f"Protocolo: `{protocolo_id}`. Rodadas por população: {len(sementes)}.", "",
             "| População | Objetivo mediano | Desvio-padrão | Avaliações médias | Tempo médio (s) | Pico médio Python (KiB) | Sucessos |",
             "| --- | --- | --- | --- | --- | --- | --- |",
